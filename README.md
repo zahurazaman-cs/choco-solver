@@ -172,6 +172,15 @@ to make the jar:
 If the build succeeded, the resulting jar will be automatically
 installed in your local maven repository and available in the `target` sub-folders.
 
+## Community-Contributed Tools
+
+The following external project provides a pedagogical web interface for constructing and solving constraint problems using Choco-solver:
+
+- **Choco Solver Web UI**  
+  A frontend–backend application that allows users to build constraint models interactively in a browser, communicating with Choco-solver through a REST API.  
+  Source code: https://github.com/zahurazaman-cs/Software_Engineering
+
+
 
 
 _Choco-solver dev team_
